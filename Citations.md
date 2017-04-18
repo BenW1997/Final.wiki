@@ -1,5 +1,5 @@
 # Sources: 
-  Motor:[Motor Source](http://www.instructables.com/id/BYJ48-Stepper-Motor/?ALLSTEPS)
+  Motor: [Motor Source](http://www.instructables.com/id/BYJ48-Stepper-Motor/?ALLSTEPS)
 
   Accessed: 4/18/2017
 
@@ -11,14 +11,14 @@
 
   Accessed: 4/18/2017
 
-  Piezo:[Piezo Source](http://www.instructables.com/id/How-to-use-a-Buzzer-Arduino-Tutorial/?ALLSTEPS)
+  Piezo: [Piezo Source](http://www.instructables.com/id/How-to-use-a-Buzzer-Arduino-Tutorial/?ALLSTEPS)
 
   Accessed: 4/18/2017
 
-  Ascii:[Ascii Table](http://www.asciitable.com/)
+  Ascii: [Ascii Table](http://www.asciitable.com/)
 
   Accessed: 
 
-  Bluetooth Terminal HC-05:[App Link](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
+  Bluetooth Terminal HC-05: [App Link](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
 
   Accessed: 

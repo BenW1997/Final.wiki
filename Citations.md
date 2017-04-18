@@ -1,0 +1,20 @@
+# Sources: 
+  Bluetooth: [Bluetooth Source](https://diyhacking.com/arduino-bluetooth-basics)
+
+  Accessed: 4/18/2017
+
+  LCD: [LCD Source](http://www.instructables.com/id/How-to-use-an-LCD-displays-Arduino-Tutorial/?ALLSTEPS)
+
+  Accessed: 4/18/2017
+
+  Piezo:[Piezo Source](http://www.instructables.com/id/How-to-use-a-Buzzer-Arduino-Tutorial/?ALLSTEPS)
+
+  Accessed: 4/18/2017
+
+  Ascii:[Ascii Table](http://www.asciitable.com/)
+
+  Accessed: 
+
+  Bluetooth Terminal HC-05:[App Link](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
+
+  Accessed: 

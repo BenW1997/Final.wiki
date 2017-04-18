@@ -1,4 +1,8 @@
 # Sources: 
+  Motor:[Motor Source](http://www.instructables.com/id/BYJ48-Stepper-Motor/?ALLSTEPS)
+
+  Accessed: 4/18/2017
+
   Bluetooth: [Bluetooth Source](https://diyhacking.com/arduino-bluetooth-basics)
 
   Accessed: 4/18/2017

@@ -1,10 +1,10 @@
 # Bluetooth Security System
 ## Introduction
 
-This project was a final for ECE 387. 
-## Purpose
+This project was a final for ECE 387. We were to implement more sensors to do something. I chose to build on top of my midterm, which was implementing a Bluetooth module. 
+## The project
 
-The purpose of my project was to create a Bluetooth based security system. After setting the password, the user would be able to unlock the door if the password is correct. If the password entered, however, was entered incorrectly, the Piezo Buzzer would activate. 
+My project was to create a Bluetooth based security system. After setting the password, the user would be able to unlock the door if the password is correct. If the password entered, however, was entered incorrectly, the Piezo Buzzer would activate. While all this is happening, a 16x2 LCD would be either giving the user instructions or feed back. 
 ## Hardware
 
 1. Arduino Uno R3

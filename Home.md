@@ -14,4 +14,4 @@ My project was to create a Bluetooth based security system. After setting the pa
 5. Piezo Buzzer
 6. 100 Ohm resistor
 7. 28BYJ-48 Stepper Motor
-8. ULN2003 Motor Driver
+8. ULN2003 Motor Driver (on a breakout board)

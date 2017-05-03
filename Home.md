@@ -5,8 +5,8 @@ This project was a final for ECE 387. We were to implement more sensors to do so
 ## The project
 
 My project was to create a Bluetooth based security system. After setting the password, the user would be able to unlock the door if the password is correct. If the password entered, however, was entered incorrectly, the Piezo Buzzer would activate. While all this is happening, a 16x2 LCD would be either giving the user instructions or feed back. 
-## Hardware
-
+## Equipment
+### Hardware
 1. Arduino Uno R3
 2. HC-05 Bluetooth module
 3. 16x2 LCD Display
@@ -15,3 +15,5 @@ My project was to create a Bluetooth based security system. After setting the pa
 6. 100 Ohm resistor
 7. 28BYJ-48 Stepper Motor
 8. ULN2003 Motor Driver (on a breakout board)
+### Software
+1. Bluetooth Terminal HC-05

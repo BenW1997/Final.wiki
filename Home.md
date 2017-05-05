@@ -1,4 +1,7 @@
 # Bluetooth Security System
+
+![Home Pic](https://github.com/BenW1997/Final/blob/master/Media/IMG_20170503_170100.jpg?raw=true)
+
 ## Introduction
 
 This project was a final for ECE 387. We were to implement more sensors to do something. I chose to build on top of my midterm, which was implementing a Bluetooth module. 
